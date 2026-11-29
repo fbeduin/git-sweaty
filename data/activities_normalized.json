@@ -63334,5 +63334,18 @@
     "start_date_local": "2026-11-27T15:13:46Z",
     "type": "Ride",
     "year": 2026
+  },
+  {
+    "date": "2026-11-29",
+    "distance": 105026.0,
+    "elevation_gain": 877.0,
+    "id": "21170859531",
+    "moving_time": 14649.0,
+    "name": "Pedalada da tarde",
+    "raw_activity_type": "Ride",
+    "raw_type": "Ride",
+    "start_date_local": "2026-11-29T13:50:28Z",
+    "type": "Ride",
+    "year": 2026
   }
 ]
