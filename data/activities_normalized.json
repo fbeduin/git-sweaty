@@ -63360,5 +63360,18 @@
     "start_date_local": "2026-12-06T05:21:24Z",
     "type": "Ride",
     "year": 2026
+  },
+  {
+    "date": "2026-12-08",
+    "distance": 80900.7,
+    "elevation_gain": 504.0,
+    "id": "21278842792",
+    "moving_time": 10788.0,
+    "name": "Just Because",
+    "raw_activity_type": "Ride",
+    "raw_type": "Ride",
+    "start_date_local": "2026-12-08T15:48:18Z",
+    "type": "Ride",
+    "year": 2026
   }
 ]
