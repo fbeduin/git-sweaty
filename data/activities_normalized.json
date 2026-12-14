@@ -63386,5 +63386,18 @@
     "start_date_local": "2026-12-10T07:18:03Z",
     "type": "Ride",
     "year": 2026
+  },
+  {
+    "date": "2026-12-13",
+    "distance": 152911.0,
+    "elevation_gain": 1525.0,
+    "id": "21334711405",
+    "moving_time": 22126.0,
+    "name": "Punk Jazz",
+    "raw_activity_type": "Ride",
+    "raw_type": "Ride",
+    "start_date_local": "2026-12-13T06:58:13Z",
+    "type": "Ride",
+    "year": 2026
   }
 ]
