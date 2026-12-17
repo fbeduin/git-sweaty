@@ -34138,6 +34138,13 @@
       "subtype": "Ride",
       "type": "Ride",
       "year": 2026
+    },
+    {
+      "date": "2026-12-16",
+      "hour": 16,
+      "subtype": "Ride",
+      "type": "Ride",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -60321,6 +60328,15 @@
           "distance": 152911.0,
           "elevation_gain": 1525.0,
           "moving_time": 22126.0
+        },
+        "2026-12-16": {
+          "activity_ids": [
+            "21371498946"
+          ],
+          "count": 1,
+          "distance": 57311.4,
+          "elevation_gain": 260.0,
+          "moving_time": 9147.0
         }
       },
       "WeightTraining": {
@@ -60851,7 +60867,7 @@
       }
     }
   },
-  "generated_at": "2026-12-16T22:25:26.750386+00:00",
+  "generated_at": "2026-12-17T19:25:45.319987+00:00",
   "other_bucket": "OtherSports",
   "repo": "fbeduin/git-sweaty",
   "source": "strava",
