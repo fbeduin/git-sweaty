@@ -63412,5 +63412,18 @@
     "start_date_local": "2026-12-16T16:34:55Z",
     "type": "Ride",
     "year": 2026
+  },
+  {
+    "date": "2026-12-17",
+    "distance": 87305.5,
+    "elevation_gain": 587.0,
+    "id": "21383256227",
+    "moving_time": 12620.0,
+    "name": "Nice to Know You",
+    "raw_activity_type": "Ride",
+    "raw_type": "Ride",
+    "start_date_local": "2026-12-17T15:24:43Z",
+    "type": "Ride",
+    "year": 2026
   }
 ]
