@@ -63425,5 +63425,18 @@
     "start_date_local": "2026-12-17T15:24:43Z",
     "type": "Ride",
     "year": 2026
+  },
+  {
+    "date": "2026-12-20",
+    "distance": 205028.0,
+    "elevation_gain": 2221.0,
+    "id": "21414535922",
+    "moving_time": 29999.0,
+    "name": "Pedal VSF",
+    "raw_activity_type": "Ride",
+    "raw_type": "Ride",
+    "start_date_local": "2026-12-20T07:08:10Z",
+    "type": "Ride",
+    "year": 2026
   }
 ]
